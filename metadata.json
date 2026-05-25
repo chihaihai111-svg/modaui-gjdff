@@ -1,0 +1,8 @@
+{
+  "name": "V0 网页高定排版编辑器",
+  "description": "基于AI与高端美学律法强约束的世界级电商高定排版与视觉意境编辑器",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
